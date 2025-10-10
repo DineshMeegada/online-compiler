@@ -1,0 +1,13 @@
+<h1>Online Code Compiler</h1>
+<form method="post">
+  {% csrf_token %} {{ form.as_p }}
+  <button type="submit">Submit Code</button>
+</form>
+
+{% if output %}
+<h2>Output:</h2>
+<pre>{{ output }}</pre>
+{% endif %} {% if error %}
+<h2>Error:</h2>
+<pre>{{ error }}</pre>
+{% endif %}
